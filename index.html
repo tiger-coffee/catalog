@@ -1,5 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カタログ</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; }
+iframe { width: 100%; height: 100%; border: 0; display: block; }
+</style>
+</head>
+<body>
 <iframe id="catalog" title="カタログ"></iframe>
 <script>
   document.getElementById("catalog").src =
-    "https://script.google.com/macros/s/AKfycbxRP8EEs3v623o06GgrVel2KgePjdAMmiZpEpEmNOrxMGDq26w5_ZCmIQyrDYjuy6SBcQ/exec" + window.location.search;
+    "ここに/execで終わるURL" + window.location.search;
 </script>
+</body>
+</html>
